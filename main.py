@@ -1,7 +1,7 @@
 
 # O.B. Montessori Center - Canteen Calculator
 # ICT 10 - Error Handling
-# Practical Activity by Rodolfo C. Lao III of 10-Ruby
+# Practice Activity by Rodolfo C. Lao III of 10-Ruby
 
 from pyscript import document, when
 
